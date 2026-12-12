@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+
+  --color-obsidian: #030303;
+  --color-obsidian-soft: #080706;
+  --color-gold: #C9A45C;
+  --color-gold-highlight: #E2C27A;
+  --color-metal: #8A8D91;
+  --color-ruby: #9B1B30;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #030303;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  /* Custom ultra-minimal luxury scrollbar */
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #030303;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(201, 164, 92, 0.28);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(201, 164, 92, 0.55);
+  }
+}
+
+/* Subtle gold hairline divider */
+.gold-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 164, 92, 0.25) 25%,
+    rgba(226, 194, 122, 0.55) 50%,
+    rgba(201, 164, 92, 0.25) 75%,
+    transparent 100%
+  );
+}
+
+/* Subtle text glow for editorial headlines over dark canvas */
+.editorial-shadow {
+  text-shadow: 0 4px 32px rgba(3, 3, 3, 0.95), 0 1px 12px rgba(3, 3, 3, 0.9);
+}
+
+/* Slow-moving golden light sweep along beveled frame edges */
+@keyframes goldSweepHorizontal {
+  0% {
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(220%);
+    opacity: 0;
+  }
+}
+
+.animate-gold-sweep {
+  animation: goldSweepHorizontal 11s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-gold-sweep-delayed {
+  animation: goldSweepHorizontal 14s cubic-bezier(0.4, 0, 0.2, 1) 4.5s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gold-sweep,
+  .animate-gold-sweep-delayed {
+    animation: none;
+    opacity: 0;
+  }
+}

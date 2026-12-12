@@ -4,3 +4,16 @@ dist
 .env.local
 .env.*.local
 *.local
+
+# Local device credentials and private settings
+adbkey
+adbkey.pub
+analytics.settings
+
+# TypeScript generated files
+*.tsbuildinfo
+
+# Local development data and unnecessary archives
+cache/
+studio/
+Watch_rotating_and_disassembling_12e83001_1080p-jpg-frames.zip
