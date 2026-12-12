@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/audiotoggle.tsx","./src/components/horologysections.tsx","./src/components/luxuryframe.tsx","./src/components/navbar.tsx","./src/components/privateinquirymodal.tsx","./src/components/watchscrollstage.tsx","./src/data/watchstory.ts","./src/lib/firebase.ts","./src/lib/luxuryaudio.ts"],"version":"5.8.3"}
